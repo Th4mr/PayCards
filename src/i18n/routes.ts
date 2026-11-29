@@ -49,6 +49,9 @@ export const PAIRS: ReadonlyArray<Pair> = [
   { es: '/es/articles/redotpay-qr-latam', pt: '/pt/articles/redotpay-pix' },
   { ar: '/articles/redotpay-deposit-pending', en: '/en/articles/redotpay-deposit-pending' },
   { ar: '/articles/redotpay-trade', en: '/en/articles/redotpay-trade' },
+  { ar: '/articles/redotpay-outstanding-balance', en: '/en/articles/redotpay-outstanding-balance' },
+  { ar: '/articles/redotpay-mobile-top-up', en: '/en/articles/redotpay-mobile-top-up' },
+  { ar: '/articles/binance-card-alternative', en: '/en/articles/binance-card-availability' },
   { ar: '/articles/redotpay-algeria', fr: '/fr/articles/redotpay-algerie' },
 ];
 
