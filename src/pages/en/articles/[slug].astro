@@ -54,7 +54,7 @@ const crumbs = [
 const schema = [articleSchema(article), breadcrumbSchema(crumbs)];
 if (data.faq.length) schema.push(faqSchema(data.faq));
 if (data.howto?.length) schema.push(howToSchema(data.h1 ?? data.title, data.description, data.howto));
-const noSignup = article.id === 'redotpay-pakistan' || article.id === 'redotpay-trade';
+const noSignup = ['redotpay-pakistan', 'redotpay-trade', 'redotpay-uae', 'redotpay-india'].includes(article.id);
 ---
 <BaseLayout
   lang="en"
@@ -126,6 +126,10 @@ const noSignup = article.id === 'redotpay-pakistan' || article.id === 'redotpay-
             <><strong class="text-fg">Note:</strong> PayCards is independent and is not part of RedotPay. This page reports published lists and what PVARA publishes about the Virtual Assets Act, 2026. It is not legal advice and it is not an invitation to sign up or deposit. There is no signup button and no referral link on this page.</>
           ) : article.id === 'redotpay-trade' ? (
             <><strong class="text-fg">Note:</strong> PayCards is independent and is not part of RedotPay. This page describes a leveraged perpetual-futures product. It is not a recommendation to trade and not an invitation to sign up. There is no signup button and no referral link on this page.</>
+          ) : article.id === 'redotpay-uae' ? (
+            <><strong class="text-fg">Note:</strong> PayCards is independent and is not part of RedotPay. This page reports RedotPay’s announcement, VARA’s register, and the block lists. It is not legal advice and not an invitation to sign up. There is no signup button and no referral link on this page. In-principle approval is not a full licence.</>
+          ) : article.id === 'redotpay-india' ? (
+            <><strong class="text-fg">Note:</strong> PayCards is independent and is not part of RedotPay. This page reports RedotPay’s issuance and delivery lists and official Indian documents. It is not legal advice and not an invitation to sign up. There is no signup button and no referral link on this page.</>
           ) : (
             <><strong class="text-fg">Note:</strong> PayCards is independent and is not part of RedotPay. Fees, limits, and country rules change, so confirm them in the official app before you pay. Crypto can lose value. This page is education, not financial advice. Links to RedotPay are <a href="/en/disclosure" class="underline">referral links</a>.</>
           )}
