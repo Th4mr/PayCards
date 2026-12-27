@@ -55,6 +55,9 @@ export const PAIRS: ReadonlyArray<Pair> = [
   { ar: '/articles/redotpay-algeria', fr: '/fr/articles/redotpay-algerie' },
   { ar: '/articles/redotpay-egypt', en: '/en/articles/redotpay-egypt' },
   { en: '/en/articles/redotpay-vs-bitget-wallet', es: '/es/articles/redotpay-vs-bitget-wallet', pt: '/pt/articles/redotpay-vs-bitget-wallet' },
+  { ar: '/articles/redotpay-promo-code', en: '/en/articles/redotpay-promo-code', fr: '/fr/articles/code-promo-redotpay', es: '/es/articles/codigo-promocional-redotpay', pt: '/pt/articles/cupom-redotpay' },
+  { ar: '/articles/redotpay-uae', en: '/en/articles/redotpay-uae' },
+  { ar: '/articles/redotpay-loan', en: '/en/articles/redotpay-loan' },
 ];
 
 /** روابط hreflang لزوج فيه لغتان على الأقل. x-default عربية إن وُجدت، وإلا الإنجليزية، وإلا أول لغة. */
